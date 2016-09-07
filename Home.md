@@ -17,7 +17,7 @@ src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKa
 src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0x2csjctC8FboatPF_TmWFxXtV7rrnn4i8aMS6M=w3360-h1770-rw" width="230">
 <img 
 src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="230">
-[Demo video](https://www.youtube.com/watch?v=MG-Fp5QgCwo)
+### [Demo video](https://www.youtube.com/watch?v=MG-Fp5QgCwo)
 
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
@@ -29,6 +29,7 @@ src="https://lh5.googleusercontent.com/9Ba-r9dwLB21fQkOYLK2CBzGgXzAtDrPtrEVVEm8N
 src="https://lh6.googleusercontent.com/wAtyokYhqzW3golafRApHdIFovAER_JDJWiTmR1kdux1TtN6h6j3umr8a8viMEa6BSf_Kdha2oPpNRo=w3360-h1682-rw" width="170">
 <img 
 src="https://lh6.googleusercontent.com/Nuqdu5kWYUgXkM-XvvTu30j9cNJH5WHeEeX0TQnvINYeiR27wF5cZhgyUOXAohklQxsDHuM-sm21-GU=w3360-h1682-rw" width="170">
+### [Demo video](https://www.youtube.com/watch?v=g-7cfe1aU_g)
 
 The android app code is available [here](https://github.com/ricardomar03/labqar-android-app).
 
