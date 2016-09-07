@@ -9,4 +9,8 @@ The connector is a simple python module responsible for collecting and sending d
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
 ## Mobile App
+### Screenshots
+![](https://lh3.googleusercontent.com/KnY9T89LNZgEy6X5mD_FoE0Uwr2LHadWBR54BboNyCrryw9hIf3Fhcdj3McpYtzOrco9gj8W0imCwSI=w3360-h1682-rw)
 The android app code is available [here](https://github.com/ricardomar03/labqar-android-app).
+
+
