@@ -17,6 +17,7 @@ src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKa
 src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0x2csjctC8FboatPF_TmWFxXtV7rrnn4i8aMS6M=w3360-h1770-rw" width="230">
 <img 
 src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="230">
+[Demo video](https://www.youtube.com/watch?v=MG-Fp5QgCwo)
 
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
