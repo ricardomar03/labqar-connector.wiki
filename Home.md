@@ -8,24 +8,24 @@ This project is currently in use by the Institute and the interested companies, 
 The connector is a simple python module responsible for collecting and sending data periodically from a mobile laboratory, installed inside a Van, to a live database. The code for this module can be found [here](https://github.com/ricardomar03/labqar-connector).
 
 ## Web App
-<img src="https://lh5.googleusercontent.com/nlXaaadpsMSA2BQZsgFtKp9VtErpDzsHx_rcchYCnOS2nDSrbThMojaH9XylHc0ai1dfg3nc6Y33aGc=w3360-h1770-rw" width="475">
+<img src="https://lh5.googleusercontent.com/nlXaaadpsMSA2BQZsgFtKp9VtErpDzsHx_rcchYCnOS2nDSrbThMojaH9XylHc0ai1dfg3nc6Y33aGc=w3360-h1770-rw" width="460">
 <img 
-src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKadnVD1mKVy8mFFhN0WsAZaXts-oDoAgOm4O5SZI=w3360-h1770-rw" width="475">
+src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKadnVD1mKVy8mFFhN0WsAZaXts-oDoAgOm4O5SZI=w3360-h1770-rw" width="460">
 <img 
-src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0x2csjctC8FboatPF_TmWFxXtV7rrnn4i8aMS6M=w3360-h1770-rw" width="475">
+src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0x2csjctC8FboatPF_TmWFxXtV7rrnn4i8aMS6M=w3360-h1770-rw" width="450">
 <img 
-src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="475">
+src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="450">
 
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
 ## Mobile App
-<img src="https://lh3.googleusercontent.com/KnY9T89LNZgEy6X5mD_FoE0Uwr2LHadWBR54BboNyCrryw9hIf3Fhcdj3McpYtzOrco9gj8W0imCwSI=w3360-h1682-rw" width="235">
+<img src="https://lh3.googleusercontent.com/KnY9T89LNZgEy6X5mD_FoE0Uwr2LHadWBR54BboNyCrryw9hIf3Fhcdj3McpYtzOrco9gj8W0imCwSI=w3360-h1682-rw" width="225">
 <img 
-src="https://lh5.googleusercontent.com/9Ba-r9dwLB21fQkOYLK2CBzGgXzAtDrPtrEVVEm8N9NFMPzFAUvpXYVelM9QcUFAo1cDKKCTs8KHJ1o=w3360-h1682-rw" width="235">
+src="https://lh5.googleusercontent.com/9Ba-r9dwLB21fQkOYLK2CBzGgXzAtDrPtrEVVEm8N9NFMPzFAUvpXYVelM9QcUFAo1cDKKCTs8KHJ1o=w3360-h1682-rw" width="225">
 <img 
-src="https://lh6.googleusercontent.com/wAtyokYhqzW3golafRApHdIFovAER_JDJWiTmR1kdux1TtN6h6j3umr8a8viMEa6BSf_Kdha2oPpNRo=w3360-h1682-rw" width="235">
+src="https://lh6.googleusercontent.com/wAtyokYhqzW3golafRApHdIFovAER_JDJWiTmR1kdux1TtN6h6j3umr8a8viMEa6BSf_Kdha2oPpNRo=w3360-h1682-rw" width="230">
 <img 
-src="https://lh6.googleusercontent.com/Nuqdu5kWYUgXkM-XvvTu30j9cNJH5WHeEeX0TQnvINYeiR27wF5cZhgyUOXAohklQxsDHuM-sm21-GU=w3360-h1682-rw" width="235">
+src="https://lh6.googleusercontent.com/Nuqdu5kWYUgXkM-XvvTu30j9cNJH5WHeEeX0TQnvINYeiR27wF5cZhgyUOXAohklQxsDHuM-sm21-GU=w3360-h1682-rw" width="230">
 
 The android app code is available [here](https://github.com/ricardomar03/labqar-android-app).
 
