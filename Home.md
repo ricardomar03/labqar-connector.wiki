@@ -19,13 +19,13 @@ src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
 ## Mobile App
-<img src="https://lh3.googleusercontent.com/KnY9T89LNZgEy6X5mD_FoE0Uwr2LHadWBR54BboNyCrryw9hIf3Fhcdj3McpYtzOrco9gj8W0imCwSI=w3360-h1682-rw" width="175">
+<img src="https://lh3.googleusercontent.com/KnY9T89LNZgEy6X5mD_FoE0Uwr2LHadWBR54BboNyCrryw9hIf3Fhcdj3McpYtzOrco9gj8W0imCwSI=w3360-h1682-rw" width="165">
 <img 
-src="https://lh5.googleusercontent.com/9Ba-r9dwLB21fQkOYLK2CBzGgXzAtDrPtrEVVEm8N9NFMPzFAUvpXYVelM9QcUFAo1cDKKCTs8KHJ1o=w3360-h1682-rw" width="175">
+src="https://lh5.googleusercontent.com/9Ba-r9dwLB21fQkOYLK2CBzGgXzAtDrPtrEVVEm8N9NFMPzFAUvpXYVelM9QcUFAo1cDKKCTs8KHJ1o=w3360-h1682-rw" width="165">
 <img 
-src="https://lh6.googleusercontent.com/wAtyokYhqzW3golafRApHdIFovAER_JDJWiTmR1kdux1TtN6h6j3umr8a8viMEa6BSf_Kdha2oPpNRo=w3360-h1682-rw" width="175">
+src="https://lh6.googleusercontent.com/wAtyokYhqzW3golafRApHdIFovAER_JDJWiTmR1kdux1TtN6h6j3umr8a8viMEa6BSf_Kdha2oPpNRo=w3360-h1682-rw" width="165">
 <img 
-src="https://lh6.googleusercontent.com/Nuqdu5kWYUgXkM-XvvTu30j9cNJH5WHeEeX0TQnvINYeiR27wF5cZhgyUOXAohklQxsDHuM-sm21-GU=w3360-h1682-rw" width="175">
+src="https://lh6.googleusercontent.com/Nuqdu5kWYUgXkM-XvvTu30j9cNJH5WHeEeX0TQnvINYeiR27wF5cZhgyUOXAohklQxsDHuM-sm21-GU=w3360-h1682-rw" width="165">
 
 The android app code is available [here](https://github.com/ricardomar03/labqar-android-app).
 
