@@ -10,11 +10,11 @@ The connector is a simple python module responsible for collecting and sending d
 ## Web App
 <img src="https://lh5.googleusercontent.com/nlXaaadpsMSA2BQZsgFtKp9VtErpDzsHx_rcchYCnOS2nDSrbThMojaH9XylHc0ai1dfg3nc6Y33aGc=w3360-h1770-rw">
 <img 
-src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKadnVD1mKVy8mFFhN0WsAZaXts-oDoAgOm4O5SZI=w3360-h1770-rw" width="250">
+src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKadnVD1mKVy8mFFhN0WsAZaXts-oDoAgOm4O5SZI=w3360-h1770-rw" width="230">
 <img 
-src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0x2csjctC8FboatPF_TmWFxXtV7rrnn4i8aMS6M=w3360-h1770-rw" width="250">
+src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0x2csjctC8FboatPF_TmWFxXtV7rrnn4i8aMS6M=w3360-h1770-rw" width="230">
 <img 
-src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="250">
+src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="230">
 
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
