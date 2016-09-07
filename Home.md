@@ -8,7 +8,7 @@ This project is currently in use by the Institute and the interested companies, 
 The connector is a simple python module responsible for collecting and sending data periodically from a mobile laboratory, installed inside a Van, to a live database. The code for this module can be found [here](https://github.com/ricardomar03/labqar-connector).
 
 ## Web App
-<img src="https://lh5.googleusercontent.com/nlXaaadpsMSA2BQZsgFtKp9VtErpDzsHx_rcchYCnOS2nDSrbThMojaH9XylHc0ai1dfg3nc6Y33aGc=w3360-h1770-rw" width="440">
+<img src="https://lh5.googleusercontent.com/nlXaaadpsMSA2BQZsgFtKp9VtErpDzsHx_rcchYCnOS2nDSrbThMojaH9XylHc0ai1dfg3nc6Y33aGc=w3360-h1770-rw">
 <img 
 src="https://lh6.googleusercontent.com/kKUFkFYiou2vhcvg7O6Jal1uENSDsw4UxWtU8eHKadnVD1mKVy8mFFhN0WsAZaXts-oDoAgOm4O5SZI=w3360-h1770-rw" width="440">
 <img 
