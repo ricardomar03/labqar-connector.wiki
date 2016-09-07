@@ -8,6 +8,7 @@ More information about the work developed, usage and results can be found in the
 
 ## Connector Module
 The connector is a simple python module responsible for collecting and sending data periodically from a mobile laboratory, installed inside a Van, to a live database. It checks the a local database in the laboratory, where the sensor data is kept, and sends it to the live database using Celery tasks and a RabbitMQ server.
+
 The code for this module can be found [here](https://github.com/ricardomar03/labqar-connector).
 
 ## Web App
@@ -20,9 +21,26 @@ src="https://lh6.googleusercontent.com/3vFOEPYpeHUShNCrPUbJWq1686qAfuoAIkQ4i2FV0
 src="https://lh6.googleusercontent.com/rzEX1-KynZ72jCdV5mgLkTb_vEbZ8ibmrXCJuqguY1DpuaWPaNAAQbxP-eXYiEKmPJ8GLCiY8vKxwaI=w3360-h1770-rw" width="230">
 ### [Demo video](https://www.youtube.com/watch?v=MG-Fp5QgCwo)
 
+The web application was developed using the Django web framework, with a PostgreSQL database and a combination of usual frontend technologies (Html, CSS, JavaScript, jQuery, Ajax) and Google's MDL to allow the development of an interface coherent with the Android's Material Design look and feel.
+
+Main features:
+* Provides real time air quality state index and the variation during the previous 24h
+* Provides air quality metrics for previous campaigns (measuring periods)
+* Provides real time measurements for multiple pollutants and the variation during the previous 24h
+* Provides measurements for multiple pollutants in previous campaigns (measuring periods)
+* Allows staff members to manage clients, campaigns, location, etc
+* Allows the detection of malfunctioning equipment, dangerous levels of a certain pollutant, etc
+
 The Django web application code can be found [here](https://github.com/ricardomar03/labqar-web-app).
 
 ## Mobile App
+The mobile application was developed using Android, using some third-party libraries like Retrofit and MPAndroidChart. It also uses Push Notifications to alert the users about some relevant situations.
+
+Main features:
+* Provides real time air quality state index and the variation during the previous 24h
+* Provides real time measurements for multiple pollutants and the variation during the previous 24h
+* Allows the detection of malfunctioning equipment, dangerous levels of a certain pollutant, etc, through Push Notifications
+
 <img src="https://lh3.googleusercontent.com/KnY9T89LNZgEy6X5mD_FoE0Uwr2LHadWBR54BboNyCrryw9hIf3Fhcdj3McpYtzOrco9gj8W0imCwSI=w3360-h1682-rw" width="170">
 <img 
 src="https://lh5.googleusercontent.com/9Ba-r9dwLB21fQkOYLK2CBzGgXzAtDrPtrEVVEm8N9NFMPzFAUvpXYVelM9QcUFAo1cDKKCTs8KHJ1o=w3360-h1682-rw" width="170">
