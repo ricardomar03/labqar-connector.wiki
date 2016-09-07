@@ -2,12 +2,13 @@
 This project was developed to obtain the masters' degree in Computers and Telematics' Engineering.
 The project is divided in 3 modules, each serving a different purpose. It provides a full stack solution for the disclosure of air quality metrics on a "real time" basis, taking data collected from sensors inside a mobile laboratory (installed inside a van) to the final user, through both a website and a mobile application. The project was requested by an environmental institution, IDAD, which is currently using the system developed to provide a better information to both their team and their partner clients. 
 
-Both the website and the mobile application are live and can be found on [this website](http://idad-qualar.rhcloud.com/accounts/login/?next=/) and on [app store](https://play.google.com/store/apps/details?id=com.ua.ricardomartins.qualar), respectively, but both contain private information and are user protected.
+Both the website and the mobile application are live and can be found on [this website](http://idad-qualar.rhcloud.com/accounts/login/?next=/) and on [app store](https://play.google.com/store/apps/details?id=com.ua.ricardomartins.qualar), respectively, but both contain private information so they are user/password restricted.
 
 More information about the work developed, usage and results can be found in the written [dissertation](https://www.dropbox.com/s/9t40rdzr5b75zlx/Disserta%C3%A7aoFinal.pdf?dl=0).
 
 ## Connector Module
-The connector is a simple python module responsible for collecting and sending data periodically from a mobile laboratory, installed inside a Van, to a live database. The code for this module can be found [here](https://github.com/ricardomar03/labqar-connector).
+The connector is a simple python module responsible for collecting and sending data periodically from a mobile laboratory, installed inside a Van, to a live database. It checks the a local database in the laboratory, where the sensor data is kept, and sends it to the live database using Celery tasks and a RabbitMQ server.
+The code for this module can be found [here](https://github.com/ricardomar03/labqar-connector).
 
 ## Web App
 <img src="https://lh5.googleusercontent.com/nlXaaadpsMSA2BQZsgFtKp9VtErpDzsHx_rcchYCnOS2nDSrbThMojaH9XylHc0ai1dfg3nc6Y33aGc=w3360-h1770-rw">
